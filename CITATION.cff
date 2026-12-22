@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: >-
+  Two self-contained formalizations: the Landauer principle and entropy increase (12 theorems), and MonJudge, a decidable dwell-based deadlock judge (11 theorems, 2 Decidable instances).
+authors:
+  - alias: Boldmadman
+title: taichi — Landauer principle and a deadlock judge
+version: 1.0.0
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/Boldmadman/taichi"
